@@ -1,0 +1,2086 @@
+{
+  "format_version": 1,
+  "repository": "JerryZheng001/-",
+  "release_tag": "evidence-2026-12-07",
+  "excluded": [
+    ".DS_Store",
+    ".claude/",
+    "-/.git/"
+  ],
+  "files": [
+    {
+      "path": "仲裁证据/书证证据整理 2.zip",
+      "size": 34512602,
+      "sha256": "4eac08a9046cf711f4c4917d4271dc3badc5680c6d789f31e4fe6131718bb6ef",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理.zip",
+      "size": 25223714,
+      "sha256": "e082a001de2f4d95d6edcfc8a364d90675212f0b9f2612fa5e5592639eb905d1",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/北京八分量信息科技有限公司报告.pdf",
+      "size": 365195,
+      "sha256": "5e840f97f6bbd7e71c585be649cf25337565eed2d84c4bb18418465685cebdee",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/朝阳区劳动仲裁证据材料清单.doc",
+      "size": 40960,
+      "sha256": "7777b8ae60269f9d4091cb425268ab1561794e8d99341fd00844dbb961fa6292",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/未命名文件夹.zip",
+      "size": 747806,
+      "sha256": "9ee75fa592cae1a520cb85304f94617068a9c48139e4a02e8111317cda60adaa",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/证据材料清单_副本.doc",
+      "size": 39936,
+      "sha256": "53157669bf55c0002ee2fe65f017e90068f7287f7910307dd64fd0509a21e4ad",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/证据材料清单（法院）.doc",
+      "size": 41984,
+      "sha256": "3da32b074d9989345260fe49b92bd64ae17726c95c147bdea12013d2659da885",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/拒绝停工邮件.png",
+      "size": 833389,
+      "sha256": "f03926f464754a7fef8eb3a66cca7937a916c94c0126ecc7d9e606abea2cf0e3",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/送达证明.png",
+      "size": 775205,
+      "sha256": "9c12e4c4a2d157e3ba711b392f3455518ce8e1720a2691caa0ac9c2193ac955d",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/2024年10-12月考勤/2024年10月考勤.jpg",
+      "size": 714961,
+      "sha256": "bd519628f184b62719b8b5226059299387083a2a6bbce4426688bcb2a1cb1dda",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/2024年10-12月考勤/2024年11月18日通知现场办公.png",
+      "size": 4416617,
+      "sha256": "2e095ac5a9629d91075296b4dfdfdaccc5bfd53ac660c733206732a1d9a0b422",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/2024年10-12月考勤/2024年11月2号通知远程办公.png",
+      "size": 3712278,
+      "sha256": "f24ea31a8b1aced7256029be519ff2c86df684de44f214cf31fddef592c05674",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/2024年10-12月考勤/2024年11月考勤.png",
+      "size": 737219,
+      "sha256": "64ededd76833cbcffb0595050d34e3db8325f991777f5a15b4050a48a356d377",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/2024年10-12月考勤/2024年12月考勤.png",
+      "size": 713415,
+      "sha256": "2f09de6aa2a9dff10e08506cdfc328be2a7b69d4ed66f3958a34729367ea7a4b",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/个税/纳税记录.pdf",
+      "size": 349184,
+      "sha256": "e7fc5100ea3d6e0ddaa071b2041c64269d81906fb4ec974af428d6604aaf5a56",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/停工停产/停工停产息壤.jpg",
+      "size": 197631,
+      "sha256": "bdfeca26388ad42b10086dae6e2adeda569bbf67a1853bb41b8660fc15a49be1",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/停工停产/停工停产通知（八）.pdf",
+      "size": 676577,
+      "sha256": "d0bb3ac895f9beb269a96df8578ce82ad3e031b695994875fe5df832bf346b50",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/劳动合同不续签/劳动合同不续签未提前30天通知.png",
+      "size": 2312883,
+      "sha256": "c9b1645e771e330c706e2942d5340b02261272cf8174cf9ad06d6b5703243344",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/劳动合同不续签/劳动合同到期不续签通知书-郑睿.pdf",
+      "size": 151438,
+      "sha256": "fcfec98e126f48ea78e2c239c46064e6968bbfff517df748e3986de538182048",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/工资单/工资条.png",
+      "size": 4652075,
+      "sha256": "3450775b6f7d093faf4b101cd4095da89de1009598288a6fd78e101200850908",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/工资单/银行流水(2024:7:31-2025:7:31).pdf",
+      "size": 190301,
+      "sha256": "4e6bf1e382e86eff19a4322e52bb4d5c054d999e584c670b7a9e27e80e168b87",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/未休年假/2024年已休年假天数.png",
+      "size": 604047,
+      "sha256": "a569c1b030c903a67b0b5ae8afc891ac2de49a7893c3dae19a46712e6310fdba",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/未休年假/2024年未休年假.png",
+      "size": 730122,
+      "sha256": "bf3629662e83a971bec71f2070d30482774c00c1bad73a127590d1d3917b83e3",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/社保/郑睿社保缴费信息.pdf",
+      "size": 174832,
+      "sha256": "db154711cc33049247836145a070ce4d30c586f9ad9890c3f4dcd0baad2ba6a7",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/组织架构 混合用工/息壤组织.png",
+      "size": 628239,
+      "sha256": "f8b02207f73b8748249a412e29ded4167a070baeeb6c1d3b2c1db41f1fd8fc86",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/组织架构 混合用工/王馨hr.png",
+      "size": 963354,
+      "sha256": "4936534a15877eacf4b1009b568edc6d0cd354884d5fc404e88bf5f59f57e0d4",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/组织架构 混合用工/被挪出群.png",
+      "size": 878651,
+      "sha256": "9bc15f9b281591c0577373f7b2aec38eb23876bf57b336cfe1cffe60d1088b0f",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/组织架构 混合用工/财务.png",
+      "size": 922729,
+      "sha256": "1a4d5c4a9c635694bfad6d58185260a4908acaa90e1e71cbc2b40868b1ec68e9",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/组织架构 混合用工/阮安邦.png",
+      "size": 892348,
+      "sha256": "cb71b0ec0da4d0fd4eba58fe38136cb684ddb88c2fb617a6c7fb539b5e0cd7a6",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/组织架构 混合用工/陈凯.png",
+      "size": 996217,
+      "sha256": "1eb0419f14fe9a104511792deda748e6251ddd0e23c59586aa7f2a083e19bfe8",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/组织架构 混合用工/魏明.png",
+      "size": 563334,
+      "sha256": "fbbc54b5dfd7a8a8682eb7be955deeef823a5a15e191d590bfe38d89cf8d4da2",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/裁决书/1.jpg",
+      "size": 200351,
+      "sha256": "70f75cbd29ce8857b80590a7ec632d94edb35d46aed7eb0de53afb1a1c997ce3",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/裁决书/2.jpg",
+      "size": 236558,
+      "sha256": "0fb1e795f092128ea5b0607763689ad244668322ea4f369d0d88bc24496f4839",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/裁决书/3.jpg",
+      "size": 216475,
+      "sha256": "49fd5aab8dd3ac2a56687c469e440094a3aa718ee7114f3ce5a025ce3f846f23",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/裁决书/4.jpg",
+      "size": 106724,
+      "sha256": "6b748e8e1a7996d8cc11384fb67b2db9c7f8459b10d9cdecd330cd170a71ce8b",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/裁决书/王静裁决书.pdf",
+      "size": 361565,
+      "sha256": "c013b55d9068c7129d2086a0c4ac2ec743169d2a5a26ef33bdee8703f44ce601",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/工作记录1.png",
+      "size": 847127,
+      "sha256": "19ed23f72f1ed05a9c12ff73361d4ed5777bfb0275d7b54ae757971148e94592",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/工作记录2.png",
+      "size": 842581,
+      "sha256": "c3b8dabeada039d786c744761c66ef6e256ebe2b5b44229a9dcd2d06cd8305cb",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/工作记录3.png",
+      "size": 855371,
+      "sha256": "ed7a62a4633f642147d1ae2b080215f4f07d536d902c86f25bbfb2088ca7969a",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/工作记录4.png",
+      "size": 813086,
+      "sha256": "e820155e88ee4bbfe9faf873b80b120bc8dc8c125dc454bb05486980794440ba",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/工作记录5.png",
+      "size": 862460,
+      "sha256": "ced2a424f617cfb7e0c8b8af469c5fb88e29a2373a6dca6035ea4a8e103d534c",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/工作记录6.png",
+      "size": 901443,
+      "sha256": "bc8961a8baa832d6fb481b8a0dbc60728ce746c6829e87aba2550a14115eda14",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/钉钉聊天1.png",
+      "size": 650020,
+      "sha256": "69fc5d1dc41a33aa88bc3bdf166f58c49c2096259d2b8049979affeeb09ae2fd",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/钉钉聊天2.png",
+      "size": 759832,
+      "sha256": "22b3c0697032cedbde703f5510a62421c631519905e4d2dc342147458bb246c0",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/书证证据整理/部分同事工作记录/钉钉聊天3.png",
+      "size": 697876,
+      "sha256": "662cf013215c739b58d36f42060514f59c92a750804cef1784201d3c134360c1",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/2024年10-12月考勤/2024年10月考勤.jpg",
+      "size": 714961,
+      "sha256": "bd519628f184b62719b8b5226059299387083a2a6bbce4426688bcb2a1cb1dda",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/2024年10-12月考勤/2024年11月18日通知现场办公.mp4",
+      "size": 58215198,
+      "sha256": "6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0.mp4",
+          "size": 58215198,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/2024年10-12月考勤/2024年11月2号通知远程办公.mp4",
+      "size": 34121253,
+      "sha256": "46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7.mp4",
+          "size": 34121253,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/2024年10-12月考勤/2024年11月考勤.jpg",
+      "size": 737219,
+      "sha256": "64ededd76833cbcffb0595050d34e3db8325f991777f5a15b4050a48a356d377",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/2024年10-12月考勤/2024年12月考勤.jpg",
+      "size": 713415,
+      "sha256": "2f09de6aa2a9dff10e08506cdfc328be2a7b69d4ed66f3958a34729367ea7a4b",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/2024年10-12月考勤/考勤录屏.mp4",
+      "size": 52667451,
+      "sha256": "b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae.mp4",
+          "size": 52667451,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/个税/纳税记录.pdf",
+      "size": 349184,
+      "sha256": "e7fc5100ea3d6e0ddaa071b2041c64269d81906fb4ec974af428d6604aaf5a56",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/劳动合同不续签/劳动合同不续签未提前30天通知.png",
+      "size": 2312883,
+      "sha256": "c9b1645e771e330c706e2942d5340b02261272cf8174cf9ad06d6b5703243344",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/劳动合同不续签/劳动合同不续签通知.mp4",
+      "size": 9207581,
+      "sha256": "88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422.mp4",
+          "size": 9207581,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/劳动合同不续签/劳动合同到期不续签通知书-郑睿.pdf",
+      "size": 151438,
+      "sha256": "fcfec98e126f48ea78e2c239c46064e6968bbfff517df748e3986de538182048",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/工资单/工资条.mp4",
+      "size": 141965141,
+      "sha256": "54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e.mp4",
+          "size": 141965141,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/工资单/郑睿的代发工资明细(2024:7:31-2025:7:31).pdf",
+      "size": 190301,
+      "sha256": "4e6bf1e382e86eff19a4322e52bb4d5c054d999e584c670b7a9e27e80e168b87",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/拒绝停工停产/拒绝停工停产邮件.mp4",
+      "size": 183412815,
+      "sha256": "2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f.mp4",
+          "size": 183412815,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/拒绝停工停产/拒绝停工邮件.png",
+      "size": 833389,
+      "sha256": "f03926f464754a7fef8eb3a66cca7937a916c94c0126ecc7d9e606abea2cf0e3",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/未休年假/2024年未休年假.jpg",
+      "size": 730122,
+      "sha256": "bf3629662e83a971bec71f2070d30482774c00c1bad73a127590d1d3917b83e3",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/未休年假/年假录屏.mp4",
+      "size": 17394310,
+      "sha256": "e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d.mp4",
+          "size": 17394310,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/社保/郑睿社保缴费信息.pdf",
+      "size": 174832,
+      "sha256": "db154711cc33049247836145a070ce4d30c586f9ad9890c3f4dcd0baad2ba6a7",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/2025年2-6月份企业钉钉工作证据.mov",
+      "size": 818529972,
+      "sha256": "56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part001",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part001"
+        },
+        {
+          "name": "video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part002",
+          "size": 281659060,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part002"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/2025年6月dhc项目开会证据.mp4",
+      "size": 493147243,
+      "sha256": "8270ad604efaf9c3d416a6bef683e9e6e0aea275dfb6d8b6384e8a1cedbfe8eb",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-8270ad604efaf9c3d416a6bef683e9e6e0aea275dfb6d8b6384e8a1cedbfe8eb.mp4",
+          "size": 493147243,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-8270ad604efaf9c3d416a6bef683e9e6e0aea275dfb6d8b6384e8a1cedbfe8eb.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/2025年7月办公开会记录.mp4",
+      "size": 10982691,
+      "sha256": "b5757470a9197e42bff8c72b3e4167b182a96261f2612bee1364175c087ac14d",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-b5757470a9197e42bff8c72b3e4167b182a96261f2612bee1364175c087ac14d.mp4",
+          "size": 10982691,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-b5757470a9197e42bff8c72b3e4167b182a96261f2612bee1364175c087ac14d.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/与八分量陈凯工作证据.mp4",
+      "size": 41702797,
+      "sha256": "4dd88b615663ca4b75f7f9498a9f1a230811100575313a3df709988ef1ce9b7d",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-4dd88b615663ca4b75f7f9498a9f1a230811100575313a3df709988ef1ce9b7d.mp4",
+          "size": 41702797,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-4dd88b615663ca4b75f7f9498a9f1a230811100575313a3df709988ef1ce9b7d.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/停工期间telegram项目工作群屏幕录制证据.mov",
+      "size": 1148287600,
+      "sha256": "a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part001",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part001"
+        },
+        {
+          "name": "video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part002",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part002"
+        },
+        {
+          "name": "video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part003",
+          "size": 74545776,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part003"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/停工期间企业钉钉会议记录.mp4",
+      "size": 47377306,
+      "sha256": "54bf6db429fb0f50894efd0006b3b66a6440385ebca45647bd802c2d2439d3c0",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-54bf6db429fb0f50894efd0006b3b66a6440385ebca45647bd802c2d2439d3c0.mp4",
+          "size": 47377306,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-54bf6db429fb0f50894efd0006b3b66a6440385ebca45647bd802c2d2439d3c0.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/停工期间公司ui设计图（cap项目）证据.mov",
+      "size": 37504408,
+      "sha256": "ce591c9839f509716053bad8fd0cc6e13596d137d3eb43409a9e4b065811c9d1",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-ce591c9839f509716053bad8fd0cc6e13596d137d3eb43409a9e4b065811c9d1.mov",
+          "size": 37504408,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-ce591c9839f509716053bad8fd0cc6e13596d137d3eb43409a9e4b065811c9d1.mov"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/停工期间公司代码库提交证据.mov",
+      "size": 39237806,
+      "sha256": "8b223e381b0600ccfc6f0b0bd831e6e01f5861448621cabb8cea3ecafab1caab",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-8b223e381b0600ccfc6f0b0bd831e6e01f5861448621cabb8cea3ecafab1caab.mov",
+          "size": 39237806,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-8b223e381b0600ccfc6f0b0bd831e6e01f5861448621cabb8cea3ecafab1caab.mov"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/停工期间各个业务口对接工作记录证据.mp4",
+      "size": 343420895,
+      "sha256": "15673a3c7d02bd57b00d6894476ee2e4bb8b5564ead3bf97c82bf88821ccc68d",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-15673a3c7d02bd57b00d6894476ee2e4bb8b5564ead3bf97c82bf88821ccc68d.mp4",
+          "size": 343420895,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-15673a3c7d02bd57b00d6894476ee2e4bb8b5564ead3bf97c82bf88821ccc68d.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/停工远程办公开会.mp4",
+      "size": 10923000,
+      "sha256": "c6a83d5d7803583f448f535600913b22df5c0f020b28df9dc2a1587ab534a459",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-c6a83d5d7803583f448f535600913b22df5c0f020b28df9dc2a1587ab534a459.mp4",
+          "size": 10923000,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-c6a83d5d7803583f448f535600913b22df5c0f020b28df9dc2a1587ab534a459.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/和后端联条接口工作证据.mov",
+      "size": 577501641,
+      "sha256": "0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part001",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part001"
+        },
+        {
+          "name": "video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part002",
+          "size": 40630729,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part002"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/开发需求修改工作记录.mp4",
+      "size": 662586247,
+      "sha256": "225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part001",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part001"
+        },
+        {
+          "name": "video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part002",
+          "size": 125715335,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part002"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/证明八分量和息壤组织架构存在混合用工1.mp4",
+      "size": 33522828,
+      "sha256": "6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10.mp4",
+          "size": 33522828,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/证明八分量和息壤组织架构存在混合用工2.mp4",
+      "size": 59870521,
+      "sha256": "a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3.mp4",
+          "size": 59870521,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/证明本人被hr踢出八分量企业钉钉证据.mp4",
+      "size": 139317471,
+      "sha256": "da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38.mp4",
+          "size": 139317471,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/项目测试工作证据.mov",
+      "size": 348926914,
+      "sha256": "e3000d26c23bfb669efe7144c86a7804e5ba1ca243435a630f4c28413d1d1257",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-e3000d26c23bfb669efe7144c86a7804e5ba1ca243435a630f4c28413d1d1257.mov",
+          "size": 348926914,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e3000d26c23bfb669efe7144c86a7804e5ba1ca243435a630f4c28413d1d1257.mov"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/项目部署群工作证据.mov",
+      "size": 391511764,
+      "sha256": "bd76eac15a20ae5753ad0f270d691fa7c5b57581603d461594827ab6ad87a5ba",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-bd76eac15a20ae5753ad0f270d691fa7c5b57581603d461594827ab6ad87a5ba.mov",
+          "size": 391511764,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-bd76eac15a20ae5753ad0f270d691fa7c5b57581603d461594827ab6ad87a5ba.mov"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/项目需求对接证据1.mov",
+      "size": 3012612837,
+      "sha256": "56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part001",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part001"
+        },
+        {
+          "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part002",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part002"
+        },
+        {
+          "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part003",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part003"
+        },
+        {
+          "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part004",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part004"
+        },
+        {
+          "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part005",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part005"
+        },
+        {
+          "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part006",
+          "size": 328258277,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part006"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/项目需求对接证据2.mp4",
+      "size": 1416019228,
+      "sha256": "d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part001",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part001"
+        },
+        {
+          "name": "video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part002",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part002"
+        },
+        {
+          "name": "video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part003",
+          "size": 342277404,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part003"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/全部证据/非法停工后工作证据/项目需求开发证据.mov",
+      "size": 709402312,
+      "sha256": "4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part001",
+          "size": 536870912,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part001"
+        },
+        {
+          "name": "video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part002",
+          "size": 172531400,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part002"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-1 劳动合同不续签/ST-1-1 劳动合同不续签通知.mp4",
+      "size": 9207581,
+      "sha256": "88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422.mp4",
+          "size": 9207581,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-2 拒绝停工停产/ST-2-1拒绝停工停产邮件.mp4",
+      "size": 183412815,
+      "sha256": "2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f.mp4",
+          "size": 183412815,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-3 用人单位不提供劳动条件/ST-3-1用人单位不提劳动条件证据1.mp4",
+      "size": 33249740,
+      "sha256": "9ad93643533e81b1dc9932320cbe28532eb0bb5e29a522234cc7d98b2f3ba3fe",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-9ad93643533e81b1dc9932320cbe28532eb0bb5e29a522234cc7d98b2f3ba3fe.mp4",
+          "size": 33249740,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-9ad93643533e81b1dc9932320cbe28532eb0bb5e29a522234cc7d98b2f3ba3fe.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-3 用人单位不提供劳动条件/ST-3-2用人单位不提供劳动条件2.mp4",
+      "size": 3917129,
+      "sha256": "e1566f131b623ae9926af8a9510d5517cd75e2dccb6302f5e6cf31fd39ec3dce",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-e1566f131b623ae9926af8a9510d5517cd75e2dccb6302f5e6cf31fd39ec3dce.mp4",
+          "size": 3917129,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e1566f131b623ae9926af8a9510d5517cd75e2dccb6302f5e6cf31fd39ec3dce.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-4 工资条/ST-4-1工资条.mp4",
+      "size": 141965141,
+      "sha256": "54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e.mp4",
+          "size": 141965141,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-5 考勤/ST-5-1 考勤(2024:10-2024:12).mp4",
+      "size": 52667451,
+      "sha256": "b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae.mp4",
+          "size": 52667451,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-5 考勤/ST-5-2 2024年11月2号通知远程办公.mp4",
+      "size": 34121253,
+      "sha256": "46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7.mp4",
+          "size": 34121253,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-5 考勤/ST-5-3 2024年11月18日通知现场办公.mp4",
+      "size": 58215198,
+      "sha256": "6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0.mp4",
+          "size": 58215198,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-6 未休年假/ST-6-1 年假录屏.mp4",
+      "size": 17394310,
+      "sha256": "e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d.mp4",
+          "size": 17394310,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-7 组织架构混合用工/ST-7-1 证明八分量和息壤组织架构存在混合用工1.mp4",
+      "size": 33522828,
+      "sha256": "6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10.mp4",
+          "size": 33522828,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-7 组织架构混合用工/ST-7-2 证明八分量和息壤组织架构存在混合用工2.mp4",
+      "size": 59870521,
+      "sha256": "a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3.mp4",
+          "size": 59870521,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-7 组织架构混合用工/ST-7-3 证明本人被hr踢出八分量企业钉钉证据3.mp4",
+      "size": 139317471,
+      "sha256": "da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38.mp4",
+          "size": 139317471,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-1 不符合停薪留职经营困难的问题 还有项目在进行 后续会有回款.mp4",
+      "size": 3384646,
+      "sha256": "dd7560ae625885e53b6d7cf1d768285513a1d49d874db993aa85265249751390",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-dd7560ae625885e53b6d7cf1d768285513a1d49d874db993aa85265249751390.mp4",
+          "size": 3384646,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-dd7560ae625885e53b6d7cf1d768285513a1d49d874db993aa85265249751390.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-2 停工期间部分员工工作证明1威海工作.mp4",
+      "size": 8293852,
+      "sha256": "635c9cab630da7997be37798ca20d535051373603c9878f2c772ab671fd2792e",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-635c9cab630da7997be37798ca20d535051373603c9878f2c772ab671fd2792e.mp4",
+          "size": 8293852,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-635c9cab630da7997be37798ca20d535051373603c9878f2c772ab671fd2792e.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-3停工期间部分员工工作证明2.mp4",
+      "size": 1136127,
+      "sha256": "6ef3aa51cfc0bf06be59b055c3b02d99995c24edf1f82152a90c8c587eeb6a43",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-6ef3aa51cfc0bf06be59b055c3b02d99995c24edf1f82152a90c8c587eeb6a43.mp4",
+          "size": 1136127,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6ef3aa51cfc0bf06be59b055c3b02d99995c24edf1f82152a90c8c587eeb6a43.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-4 停工期间部分员工工作证明3.mp4",
+      "size": 4784241,
+      "sha256": "13ce080fb6fd2b3fc08dbd81f29dae43df223a37123a0f438277b2ecd085ee3d",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-13ce080fb6fd2b3fc08dbd81f29dae43df223a37123a0f438277b2ecd085ee3d.mp4",
+          "size": 4784241,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-13ce080fb6fd2b3fc08dbd81f29dae43df223a37123a0f438277b2ecd085ee3d.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-5 停工期间部分员工工作证明4.mp4",
+      "size": 1413835,
+      "sha256": "e1f0e65df218b9cf2866adc3fb343b875610aaab0eb92bd714fc564ed0a41c0c",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-e1f0e65df218b9cf2866adc3fb343b875610aaab0eb92bd714fc564ed0a41c0c.mp4",
+          "size": 1413835,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e1f0e65df218b9cf2866adc3fb343b875610aaab0eb92bd714fc564ed0a41c0c.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-6 停工期间部分员工工作证明5国资.mp4",
+      "size": 7190748,
+      "sha256": "315429ad0b1cb1ef2d6b9ef6e2c68d0e893b026932c232599491b41e4ed935f2",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-315429ad0b1cb1ef2d6b9ef6e2c68d0e893b026932c232599491b41e4ed935f2.mp4",
+          "size": 7190748,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-315429ad0b1cb1ef2d6b9ef6e2c68d0e893b026932c232599491b41e4ed935f2.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-7 停工期间部分员工工作证明6基金监管.mp4",
+      "size": 8955909,
+      "sha256": "1cacce30997e655ee09272322cd2409d778d120860fde5f38c088c27750b3649",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-1cacce30997e655ee09272322cd2409d778d120860fde5f38c088c27750b3649.mp4",
+          "size": 8955909,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-1cacce30997e655ee09272322cd2409d778d120860fde5f38c088c27750b3649.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/ST-8-8 停工期间部分员工工作证明7.mp4",
+      "size": 3344557,
+      "sha256": "9fd900ea874c957166bed04ed9f0e7dcede68ec18b6832d9f70d28708d4b416a",
+      "storage": "release",
+      "parts": [
+        {
+          "name": "video-9fd900ea874c957166bed04ed9f0e7dcede68ec18b6832d9f70d28708d4b416a.mp4",
+          "size": 3344557,
+          "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-9fd900ea874c957166bed04ed9f0e7dcede68ec18b6832d9f70d28708d4b416a.mp4"
+        }
+      ]
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/停工期间部分员工工作证明1威海工作书面对话记录.txt",
+      "size": 2504,
+      "sha256": "69b725c0fb13f74f77782c4ba2fc025fa3d1d5228efe569785b50fe8c09559ef",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/停工期间部分员工工作证明4书面对话记录.txt",
+      "size": 268,
+      "sha256": "cbe2bc2a2afc3122441eefa974ce7fdb960421ffbebbd01f42054fbd9e6759ad",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/停工期间部分员工工作证明5国资书面对话记录.txt",
+      "size": 1148,
+      "sha256": "516ac54000fce68923b31214c36af278d0fcbee6c53bda89700110a55ec08c57",
+      "storage": "git"
+    },
+    {
+      "path": "仲裁证据/视听证据整理/ST-8 停工期间部分同事工作记录/停工期间部分员工工作证明6基金监管书面对话记录.txt",
+      "size": 1608,
+      "sha256": "0583bc2369f9c75fd0380603063e9834b85afcd707b940135ed94ce8898ce6b9",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.09.02.png",
+      "size": 470300,
+      "sha256": "4876e45c97fdce7fe1278ffa5d9c086b5c67843d82b5b3971065e8c35d8d0a61",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.19.54.png",
+      "size": 471176,
+      "sha256": "a483ec60374605f52a0f9e16310d2d7df5dd998ae171013485e939af50291f02",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.20.27.png",
+      "size": 584993,
+      "sha256": "9720b6a8ab11670f90696c940a74018b2585fa265fe71245481719d2c5b450d1",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.23.41.png",
+      "size": 441239,
+      "sha256": "55d62f16b42de1945e82ea9647be21631e30018099ade5de93abe4ba5bdd498b",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.25.08.png",
+      "size": 489093,
+      "sha256": "201d8c4823a71a8c18f029b609892abdcbc9207d8ab6948725203d89d9e33f0a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.27.34.png",
+      "size": 491227,
+      "sha256": "8b23fbdd7a51e50f50918738a71593e91382cc0a1e4085f0d6f4668edea32704",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.34.53.png",
+      "size": 489959,
+      "sha256": "96f1123abfb3c0cbeb5ebbba12a424b7998d4361b45d12e6b08ebb810870a0b9",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.35.19.png",
+      "size": 461208,
+      "sha256": "5edb63ffae178e762ea03506b0a8efe2c2317b9b5a8068b9f338eca1fcb22be5",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.41.04.png",
+      "size": 478854,
+      "sha256": "c9fc4aea1633429afaa711edf58cf2a4022653954599044ae92b2d47d3f204df",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.44.58.png",
+      "size": 431822,
+      "sha256": "6939f2606d81645a5ae2e63c3da1e121fbc6e36000a22b7d5ec4258462cf1470",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.49.53.png",
+      "size": 372236,
+      "sha256": "32091d8e625274718e586a6e87e40793dc58e80e9834420356b0ee80eddd2d65",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.52.47.png",
+      "size": 418970,
+      "sha256": "11c2c69aa93c7267ce59d4b35a6c3ad444b20ba6a6f65e284981ddfb6993d278",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/tg 群工作证明/截屏2026-12-04 17.56.34.png",
+      "size": 466401,
+      "sha256": "1279654aa302735bd979e03cc61133dfbdbb4e9f0b2fc7a618548f832a5349e2",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.22.47.png",
+      "size": 271260,
+      "sha256": "d99b8fc9e5e952b9769b2ee181ecf3a62768354b46a9ef8c2536de67b3496f85",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.23.09.png",
+      "size": 463710,
+      "sha256": "424131b137020ae23550bf6fcc14de38953a9f610e5d3e353e2d9170c0f9904c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.23.28.png",
+      "size": 267483,
+      "sha256": "b4af98f76b174568478a5306707681f67779e1711148e31814896dcc98be9d3e",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.23.45.png",
+      "size": 341603,
+      "sha256": "364dc9328f78da6d1b335dc871e4cf70c02f21a3c36dcfd13b3f0c75633c8002",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.24.02.png",
+      "size": 328158,
+      "sha256": "fd26b23d899095b39c4d91fc087f97048fa158848b7819247111aea38cf3d037",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.24.19.png",
+      "size": 287425,
+      "sha256": "d626a7b61cb2bdbdb2cd57bfb01839ff1873a7e3b9ff1dfcff2045d54ab68192",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.24.39.png",
+      "size": 261109,
+      "sha256": "926a72e76450ef009e9e7f78b6729d433e5e2cb16a7bd4eb84a7684c7b800a0a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.25.02.png",
+      "size": 392510,
+      "sha256": "6968bd3db24bd889ce523515cf8207aaed9ac647736a65dd9b4083fe9c9f12e4",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/产品对接/截屏2026-12-03 23.25.39.png",
+      "size": 589849,
+      "sha256": "4df33f4ee5a9c6f10ec5561d7d413f1ef3ae51ffac26abc64a24581667103d39",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.53.50.png",
+      "size": 190214,
+      "sha256": "b37486e8aa0e6a703835ab75ada0a76ed8537770c66d6cd3107aa81f633ce4b7",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.54.33.png",
+      "size": 216144,
+      "sha256": "846d825d87eb6f58b4dbcf9cd9ca539dea45b99b62a8fee909e5d93e696d87e3",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.54.55.png",
+      "size": 218311,
+      "sha256": "f793e8f7486baf032c21ff8118e9b5fe757b2cb607089150cc7153cb1095bc04",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.55.19.png",
+      "size": 187000,
+      "sha256": "8752f5ddc6d50b84ccf44b6a5a92b8da9104a0f4feb9fb0488c6889765b6941f",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.55.38.png",
+      "size": 269645,
+      "sha256": "7f9545dbe0afa16347bc4f5c5e4dfae7c26d73e392dcb28d1a51e4017f204de3",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.55.54.png",
+      "size": 225614,
+      "sha256": "d527f94d4a9c6fc880e5842d313962d1d06a4f199c88de9d00d90cba6bce1b84",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.56.08.png",
+      "size": 263231,
+      "sha256": "694278c7d1d620d6dcca9748be23b2926cda40b3b69bcd0b704cc54e312e8340",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.56.23.png",
+      "size": 294347,
+      "sha256": "37ebf3335987f32475c925140055aabdd5927c4258ad139d334ee3436018ffca",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.56.40.png",
+      "size": 236626,
+      "sha256": "036894e7ac24531191e2eb184323afbc38678cfbf2891c24d6dd57fedd927764",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.56.59.png",
+      "size": 364330,
+      "sha256": "7007dd2d1ea208d60f7f2201544673491d967b31cbd1ce06c313a628d8405ec5",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.57.16.png",
+      "size": 353181,
+      "sha256": "d15ce6f983f306c3063ac911ac4f643732eb163cce279cfc8dd50266264ded74",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.57.36.png",
+      "size": 198178,
+      "sha256": "d494f1b76872676ef4109c220d3f09662405d6e0f2fc50276c47775605069d44",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.58.13.png",
+      "size": 278825,
+      "sha256": "bdacb9c92a991fddc72d6d17071ee0aaf591d6032a75eaa9045a2b1e34ace28c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.58.31.png",
+      "size": 211357,
+      "sha256": "528d9b63857f91e532d159805e22dad47d8e1ea51aa825967b77743c678436a4",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.59.23.png",
+      "size": 318522,
+      "sha256": "40b23e9b637f1654fdad9e2b9117a4f5f1971523614f8bec43b40f58480068d3",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.59.42.png",
+      "size": 258628,
+      "sha256": "cc5afe0457ae6d50535cc16413c956c945142f2f9de196331f84023b11c6cddf",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-02 23.59.57.png",
+      "size": 246630,
+      "sha256": "dd82c554e94c14b940681a8998bf22e0c6c760329589a8a8ca0d4a5dc36371c5",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/刘达后端工作对接/截屏2026-12-03 00.00.14.png",
+      "size": 88422,
+      "sha256": "c65772669d9965fce77ff2374836552e9d713d3070341d84cd5a6a994c904662",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.41.35.png",
+      "size": 296273,
+      "sha256": "f4c0197f9ba9ac5f5ec11a3e8d321c2e81c2034ef547f008aeb1cdaf4818b9e2",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.42.20.png",
+      "size": 309699,
+      "sha256": "259192622f6b414a6f59c51262471a9b84ab01f35b6d449bb16607b07cc75a50",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.43.03.png",
+      "size": 316270,
+      "sha256": "11a451188998fde9f10a5f437408e0eaec03731a12626ca91dc173f42b1ae708",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.43.35.png",
+      "size": 369946,
+      "sha256": "8b6987d23c99eca594d023ddf9141a048055a6ba66184dcb2cab85e30d353c5c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.44.03.png",
+      "size": 600202,
+      "sha256": "fe6f19a451d8666e15ad1d0abde09f39978207d807abfbfb91165132eb161286",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.44.22.png",
+      "size": 404333,
+      "sha256": "c9d14701bce78daac6fe1f9b71a6f060962078a63fa98107062b6995e1e37b38",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.44.53.png",
+      "size": 269183,
+      "sha256": "aa90364c6c1c03742593081c1c96f6542527297220c777c4869853c366eb0a6d",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.45.21.png",
+      "size": 385081,
+      "sha256": "bd9dde89cd9f8a24a1dc31a0f1ce2beb5345f576a35d78b80b6fdd1fa55e9cbc",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.46.08.png",
+      "size": 577285,
+      "sha256": "ce6f562df84d51325b6a623ad398388406e9e76cf835545155c1e76976216d29",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.46.27.png",
+      "size": 451723,
+      "sha256": "f96e7c240aba218319474813f77207bf99db90c0f87eb75b5dc350f894232392",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.48.08.png",
+      "size": 319158,
+      "sha256": "4b5c6c097345fa85c073cb2631e6cfd1124baa2585c893499b6abca30fb994c0",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.48.56.png",
+      "size": 476821,
+      "sha256": "1805fbaa0dbde18005b18dccfc229c71b7618a190732d680e870a382d010374f",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.49.25.png",
+      "size": 318963,
+      "sha256": "a3dc7a2ae9624eb8d01131915630e4717f42f86cddc66752e751948985ce2a35",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.49.50.png",
+      "size": 233322,
+      "sha256": "769533e01dbdb1ec9ae3657aa652fc1209b17735622bc10d5fad801bd5c686a2",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.50.03.png",
+      "size": 470211,
+      "sha256": "de9decf31b5aaa9b68caaf2b8b2f20cf1184453a311aec42d8494520e61d5af3",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.50.18.png",
+      "size": 303458,
+      "sha256": "7fdfe34d6af08c5b6fcebd3bbb99f56cc94a2e2d67ea96e88d7edd56f6dc8fa2",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.50.32.png",
+      "size": 349266,
+      "sha256": "216d6ec030adcabb921f3719b52d06fdf42b8ad3f13b87d273412d1df039e943",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.50.46.png",
+      "size": 379160,
+      "sha256": "afaeae5b344a3fe2de40abbd5d9116a6fc1a3e021196000c531b134386449db3",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.50.57.png",
+      "size": 281194,
+      "sha256": "ffbc79ea52ad4abae87ba149f3f29dc386f4f1313e425283c991136a8ac9a5fd",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.51.51.png",
+      "size": 307206,
+      "sha256": "c88cfc900dc795559e4fcbdeaa538f55166c375a61b4bb0b2e264760d950ebe0",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.52.15.png",
+      "size": 237720,
+      "sha256": "0dbf6b28516b57428e872d9225ff7cd76513dec425e2fe331b1cdddd68dc677c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.52.27.png",
+      "size": 388334,
+      "sha256": "aa2c64ff89e7654e93cc90fd9b1174fad9d386d813e9c97b0818a7f56acbde75",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.52.44.png",
+      "size": 255211,
+      "sha256": "42d38573bc095e8bd43dc227b142a0d91593fdfe714b217b44df1975493d2ea3",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.53.02.png",
+      "size": 238524,
+      "sha256": "969c138564168d9172b715e3de8f0f1ff6d8272569423ec520d82107e56cd81d",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.53.13.png",
+      "size": 311885,
+      "sha256": "b860d0a6f3c1779740bd7220b8eec3108d1f547a9ec164fbde142ed825a25290",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.53.28.png",
+      "size": 333294,
+      "sha256": "8be41fa77f11e1d6c2b0cc039c1353dd9ea4b8c61df6d73c739d49efcc5ef04a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.53.56.png",
+      "size": 330310,
+      "sha256": "52b622aecafde584a340ab1ec4b064a5d7ee0f2642f4992772d546d8fa40fbd6",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.54.14.png",
+      "size": 270118,
+      "sha256": "8b8939a986539586a439ced38ebe2e16a049d982c22de351c4a4b19e3629a5c2",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.54.27.png",
+      "size": 329246,
+      "sha256": "724a5514c219bccdd0ef092f7dd826cb90a908ea54874d7660353539806a41a1",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.54.44.png",
+      "size": 311438,
+      "sha256": "091e2291203279ef3eb3ffc03dc7f78508f4e019224e4c4d6ac8b09c1c983054",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.55.09.png",
+      "size": 258933,
+      "sha256": "0f40b91ea6458618b4b599efab84e6fe41887cf26acf93759110c265de9a04d7",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.55.23.png",
+      "size": 332150,
+      "sha256": "205a0edc60c009084fd224f18554fe906fdc8b5ee11f53b45aa17d8a8c104bd8",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.55.49.png",
+      "size": 302825,
+      "sha256": "20c453ce0a03ed0e6b8000a87e62b22782d729415200a54dd377ff5f087786fd",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.56.11.png",
+      "size": 470180,
+      "sha256": "130863bdff57628959b6cf86468bea3f6d580974313ee2a9d19746a4b3e3fa93",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.56.48.png",
+      "size": 243060,
+      "sha256": "ecc34ed445dbc482dfa3167ba4c49fceed6c14cd1aeea537d9bd332f9c1d9e93",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.57.01.png",
+      "size": 276731,
+      "sha256": "24b76ce25b009a2fa77ec5e6cf2ad630f8d4499179c98077ed645ae683270214",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.57.18.png",
+      "size": 251230,
+      "sha256": "7f0f95aeca017852d37bda36f67f120db6efdd9c641f09ede743bb9f13298156",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.57.46.png",
+      "size": 295581,
+      "sha256": "f289112dd94fcff4665aa7225b919294f4b5cfc9edaa8b79068618a8af5c261d",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.58.03.png",
+      "size": 242004,
+      "sha256": "01734ad691723fdd55e6a31737128e46c4ae59be256281279e169a09eb02b284",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.58.39.png",
+      "size": 471434,
+      "sha256": "19be0ade19a4b64fe17622ee52ca53abc365087c88ae044444f58745ec2ea917",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.58.56.png",
+      "size": 435683,
+      "sha256": "5de11a145d1a960bda3dcd2cc5d1d0c833d75a47503d30bbf04a4b57274dd84b",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.59.30.png",
+      "size": 422114,
+      "sha256": "19b0f905582b374367dabb044a6876608199d260c0bff68ad7482486606e2eee",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 21.59.56.png",
+      "size": 286004,
+      "sha256": "b170bbfedecb3168fbc67ba9ccdf9b04be5bde8fe36613810c3c98995f024843",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.17.00.png",
+      "size": 314020,
+      "sha256": "c888d2a45af11b7c3e6886cfc541d89233c3819b9cb90b8c643d0c580ea5ff17",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.17.20.png",
+      "size": 385951,
+      "sha256": "359af39885661f8fb9c443b001750534d718111db6b024ad9101bba9fed4e8bd",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.17.44.png",
+      "size": 282209,
+      "sha256": "115b94073aab3c829d06589f6cfd2bbdd7d6e72c5c7c8c9828ac883a954bfef1",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.18.11.png",
+      "size": 421284,
+      "sha256": "a69baf72711f56e62ff60581fce30f1e754590b52a27828f5f639daf3c00f186",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.18.27.png",
+      "size": 278432,
+      "sha256": "39e057da851d965213792b2ed0eb736cc3b94913cca10a993845a52067421a85",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.18.39.png",
+      "size": 363384,
+      "sha256": "ac41e052090cadc91b5d8f4430c9714a245a287a6e267bc355749dd42d2dc58e",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.19.10.png",
+      "size": 335792,
+      "sha256": "44fded4de93a9c02b3cf09d4220d530aed1eba966cc73d09a15f9823067d7ce7",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.20.04.png",
+      "size": 410889,
+      "sha256": "e615e7567bfe33e72b8441eb771f9cab5b494a4d28ba24b93c96f15682849410",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.21.01.png",
+      "size": 229461,
+      "sha256": "919748c2cb744426039c85319d42164809c6dbe7bdb41d375bf6da967385f89c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.21.45.png",
+      "size": 305774,
+      "sha256": "10dd6494b1c1ecd415463da4fa677c11176e7b3f62d94a837439306f4e618621",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.22.19.png",
+      "size": 197538,
+      "sha256": "9e99bc8309204edc82e341b77a81050f69300e256a349c9958e08f389dc30a4d",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.22.36.png",
+      "size": 555758,
+      "sha256": "012956401aa62fb6d9ef2e6be54087f990246668743082b6e89170604200b955",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.23.01.png",
+      "size": 284111,
+      "sha256": "2b6749805cbe314b14667218047a9f24c3f721589ac9cdac12443397f5d30db9",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.23.16.png",
+      "size": 251352,
+      "sha256": "2912fa2f503ecf9b4a388ed1feda5c7ba23af52d8398bb59d521afde7f490c96",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.23.54.png",
+      "size": 729029,
+      "sha256": "16be3b318d4f4b506a32b77bcc9ba40a52cff633dbe9a003d63b24fd68f183ca",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.24.32.png",
+      "size": 521048,
+      "sha256": "448705c5bc9bbb1828698e226e3296d04899307be1304080e4f22bcc1469ed6e",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.25.01.png",
+      "size": 472903,
+      "sha256": "4b16b1d1b897d3dc01d11830f5e5c5e6473f2b0535de3fc23e9bef07eac9577c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.25.26.png",
+      "size": 423982,
+      "sha256": "0a154f8d7a08bf8a38a7e12c059db13580db5ad4aead7d392a57b78f1e475316",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.25.44.png",
+      "size": 323139,
+      "sha256": "859cb2ef494190031c8b7227c4a5ba9c6bdfbe515a132fba0df5f613f3647e7f",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.26.18.png",
+      "size": 268263,
+      "sha256": "9f1e9f77afa2ad5d254ec1d19046e4611718ba63d5be9406a484fc5408c8e5e1",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.26.39.png",
+      "size": 436153,
+      "sha256": "ca6195b4b6f41cb4784f915a628d60420572a49d8902e7a8e6058ac5bac26ea6",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.27.03.png",
+      "size": 209771,
+      "sha256": "93b017cec0f48c2f44139ecda13781ab5275d949f4451cec080e76ab7f8da46d",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.28.24.png",
+      "size": 212493,
+      "sha256": "93f494d2a0eb7717a48c6a88912026463b5368087ec49f46fa070e707497bf71",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.29.20.png",
+      "size": 347101,
+      "sha256": "3fa17de4877e765423f5737d8f2f03775355d3e6b86604e475308d8cb724ceea",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.29.46.png",
+      "size": 361133,
+      "sha256": "6471cecc141282b75c719a5f97731f67d0b68b94fd29fd4f0c7d5031f43322e0",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.30.03.png",
+      "size": 270318,
+      "sha256": "ca3d317a222a2a8e1bf5cf4140f7f4e36cc952f0abe6743a337e52ef24d59372",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.30.50.png",
+      "size": 306721,
+      "sha256": "a09868d8a0a9001b75f9366f98e075a229725ca5ee46179f23a90211468440da",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.32.15.png",
+      "size": 467514,
+      "sha256": "dc8275159a63f429477e4ada208c06b360f98ac43ea355cac7e9da41bad92cf6",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.32.33.png",
+      "size": 219359,
+      "sha256": "105f04f306b4e3eedbbed185d9d41d0bb80a867243ab478913d2775317782eda",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.33.06.png",
+      "size": 252020,
+      "sha256": "b7f918c1e5c235311b0ff6c6acbd8b836eb9899d3fda4a84c0c6dbfb0ffa9fec",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.33.20.png",
+      "size": 243893,
+      "sha256": "5a813e5ffe7d7271793af448034c46179469630d76a83274c19fbde2b1e93e4a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.33.44.png",
+      "size": 344208,
+      "sha256": "93ff33c7d023a8eca95f5b6c167fbed50cb3a99a66f9d76817e2b21bbbc40bfb",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.34.01.png",
+      "size": 325122,
+      "sha256": "bfdfb05bdaaba9fb1d85e2848decb1cae9cdde83f112f942c3fc80fea83808d3",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.34.23.png",
+      "size": 397376,
+      "sha256": "288fd04f1ba0f6ad417521b3b417e0be4b431cc8ff0cebedc04b2d6541799a15",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.34.55.png",
+      "size": 334188,
+      "sha256": "08007cddb71dcbb57da4e903c54f9a23738d9a316c6467cf1b286469b33db900",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.36.00.png",
+      "size": 282067,
+      "sha256": "86fff0eb6dc40a114304e1d00399bbae0cefec4dba0a7d4d774123059d7581b1",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.36.48.png",
+      "size": 296234,
+      "sha256": "e5702b06017a24f00b6c89ba7ad3a3fe8f0c517f21aadb8487cfeefc71689c97",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.37.04.png",
+      "size": 257324,
+      "sha256": "ba620f70ef204f61568ce9019f1d2197a6ec8ce5e3f85d98de684b7a85e2e1aa",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/段路辉工作对接/截屏2026-12-03 22.38.19.png",
+      "size": 258291,
+      "sha256": "1088ef1ccc8f9792b324d18fe7402f01ee6b52636970badf10b0470c2842575c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.02.08.png",
+      "size": 262480,
+      "sha256": "f0fb6308b9a82374fb0e9694e0be87a86cda18707af6a4637e5836fbfb274b5a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.02.33.png",
+      "size": 319376,
+      "sha256": "efb609f6678ca5e5dc725b52119ceda374cb4ca2db8437f31b0bb6b4e2546574",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.02.48.png",
+      "size": 351563,
+      "sha256": "887cacf0ce23087b7f0e7e1983b310cb9b3a7dadd1745d057a09859782b1a2de",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.03.00.png",
+      "size": 301929,
+      "sha256": "0b8992b86fdc1390451d97e9e266557cf380950ec8d75b30954668a636ebdd4b",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.03.13.png",
+      "size": 350126,
+      "sha256": "51e5b502a0b9eb2493f13e28f2873c25a4c4c19c73ec7a48a859cc6811ffcef6",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.03.34.png",
+      "size": 268495,
+      "sha256": "52fe072ed3b44d4e49ff99814da60aaa35041646579163b24b8c38549ba17729",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.04.08.png",
+      "size": 397139,
+      "sha256": "7ca3eedcfba0d1ea5ecd1b21437fab471f892f6a38d4dca67b947f02b26e4f3a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.04.22.png",
+      "size": 537994,
+      "sha256": "c1f5775866dc211aea60b885910266b46c9c9125fb7bb7e8057b5f48125bf4c5",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.04.41.png",
+      "size": 444271,
+      "sha256": "64e8e732f38208a539d6ad7583adfaeb2fca0dc7ed29e6feca4fbb59221368a8",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.04.54.png",
+      "size": 260513,
+      "sha256": "6948eec46d294ffa39257e9ccaab2a249be41413c7e46c48089e15b78c4eddc0",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.05.16.png",
+      "size": 389353,
+      "sha256": "45727fcc8457066719f62d34565c82c214653f8399e25437d28aed4be79ebcd1",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.07.11.png",
+      "size": 393573,
+      "sha256": "c8758738361e54b5d72926283a0b40af439285df7dfe3b0d4bdbb95d2c8eb7a2",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.07.36.png",
+      "size": 248665,
+      "sha256": "423374a9317910945b63dfcea509cb660ce43aee6d43d7da903b7f5d0450361b",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.07.55.png",
+      "size": 362772,
+      "sha256": "7d8fe3cecdd2f3e508ed1749fa2228e7ce5286943ce751f163c94e6521520940",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.08.11.png",
+      "size": 311347,
+      "sha256": "a05f8798b3e6f1cc15b0397ef6cf2358c81db8a89a06ae6419ad8ff561b65e6f",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.08.29.png",
+      "size": 416576,
+      "sha256": "980baa9a748007d49ce88b3d822abc8328743bcde98729df083474600e00110c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.08.55.png",
+      "size": 352376,
+      "sha256": "8e6671f4e99eb483326500f3af08e0ebb7799b02654d362020daec73ce205da6",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.09.24.png",
+      "size": 467134,
+      "sha256": "c32a18aa3ff6c7f7ecf1d73edb499031a4353321f99d2682cbb39069dacfac44",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.10.18.png",
+      "size": 324032,
+      "sha256": "7bb13da9e66b6345560646880765549a49333c3e97e7e1bccbee6d650b3ea72a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.11.13.png",
+      "size": 218528,
+      "sha256": "8e72b053cdaec9877df98df7b1d55d53e9495773d0a04dbf2f8224c327d1ffa2",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.11.52.png",
+      "size": 211744,
+      "sha256": "57770692c979c1def2811d758658499ec72c0c08479460169b97a290ce63d5e4",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.12.11.png",
+      "size": 227929,
+      "sha256": "78f167496af5c1ed40017e6b9bd364781343139e342fc71ea56f111ec68a255c",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.12.24.png",
+      "size": 359026,
+      "sha256": "5db76624c9231d9e0e354bdf5125d6d863ae9de3ba1b046b4288b1c8281edf85",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.12.52.png",
+      "size": 226657,
+      "sha256": "91a49972f7a2b0a54a68037fe1cc600fd5e8a148b3a25523127532e7c5266390",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.13.16.png",
+      "size": 243647,
+      "sha256": "8ad7a1670cb387ad3a6a97ddc5da3e92cc3ac0b0c1c44e0d292b9b9b8b24478a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.13.41.png",
+      "size": 310635,
+      "sha256": "37c5715fd3bbf2e10cd862316166512d61df40feacc86657252317787e18d25b",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.13.57.png",
+      "size": 256548,
+      "sha256": "74ffcc111cd8698eec073061bc143ec5fd714132a450c4a00d2f418a42166b48",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.14.22.png",
+      "size": 288537,
+      "sha256": "043b7c7f42bd2f366660acb0d96ed9cea86d1ea475c9e9a359865ad9402fb53a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.14.44.png",
+      "size": 270580,
+      "sha256": "b5185158478f17b8de8101d909f17525f20cbc92f634a8fcd2d18d2670a26fa5",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.15.08.png",
+      "size": 392645,
+      "sha256": "daee02a41c9b9a99865290cfd4e28d2e94e2d537ab13e84a2c83a5f5cd7014d5",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.15.26.png",
+      "size": 272218,
+      "sha256": "621779e94bdf3a2237b8bc98d3c318ea25b45c87ea33c96598b9d067aeebea9e",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.16.10.png",
+      "size": 400219,
+      "sha256": "b2eaaf1288871f3edd2c3032baf41c6a3eedc91b42c010400f0305b974a51881",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.16.37.png",
+      "size": 363566,
+      "sha256": "d36d58a6d4458efc586982f066a25e6c24eac4fa1af10ffb9e60aac680e32b46",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.17.01.png",
+      "size": 361318,
+      "sha256": "72795663f0be96a9241febeb330c80eb02185e91f101f612904768507dda9528",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.17.21.png",
+      "size": 225094,
+      "sha256": "bbd3de252052f13187feee85fa74afe1741e205dc20fb13f68d8bb8211e466f8",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.17.34.png",
+      "size": 262435,
+      "sha256": "3f8c97e3a5677876128f99b4ff7f2c823a17100f19f2891ff8a70bc1593a939e",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.17.50.png",
+      "size": 264328,
+      "sha256": "5786f23e69c55dfee623a9cabb5718dba84273b079764abcbead4e95020fb117",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.18.28.png",
+      "size": 349395,
+      "sha256": "c381d92dd210c68bb7c3b5e8564aa36cfeb4c917144ada5ffe4fe3f3ee94e621",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.18.53.png",
+      "size": 269410,
+      "sha256": "90f25586da223a0eb37003ef2d7f39ca6a06d299348d265883730748332f3bb7",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.19.24.png",
+      "size": 261159,
+      "sha256": "5538c3e710143340072f109cac081792d09bea26ff45fc2961bb2d68bbbc1eaa",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.19.43.png",
+      "size": 285421,
+      "sha256": "da8a1266fe36b940f40590e0b3f51f379bb1ee8c34232c206c289d4e50bed742",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/运维对接/截屏2026-12-03 23.19.57.png",
+      "size": 259724,
+      "sha256": "50ffe7baa6f7fab72a8abe614d12457f60cd228f141290405f3001e174a429f8",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 22.45.03.png",
+      "size": 297967,
+      "sha256": "4d9abadecce1cf125f49478a76ffaab2bb0daa9a57b220dc6d8eec69d3ed2f80",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 22.45.37.png",
+      "size": 289154,
+      "sha256": "f218cc2b0b1f2331dc3452229a570efcd37c703f135e647cf836af38a9dfdbad",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 22.46.04.png",
+      "size": 288741,
+      "sha256": "ea6c70adc74a46d04dc43a295d452ba9f7f32548b5c750ceefa56045f35ecefc",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 22.46.22.png",
+      "size": 300471,
+      "sha256": "7613c72a59fabe8902e592e8a63d0b284cfc2d90327f667f7b2816b46ae2091d",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 23.52.47.png",
+      "size": 398416,
+      "sha256": "87e11637a7328d56f80b389fe6b7170908dd621f4d9261bc44994dab908215b8",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 23.53.20.png",
+      "size": 198836,
+      "sha256": "48638cf3aca63614f4cd8ce24aa4f935d673e68aaf412d23fb20255bc3488870",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 23.53.48.png",
+      "size": 174306,
+      "sha256": "8c0ddcad06058549555a472a7f526234c93ef58aed0f60984fd0691e3c43b4b6",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 23.54.15.png",
+      "size": 202385,
+      "sha256": "86e9e2f2d131e505796ee3cbacda8707abd44003d0e772f26ebb485d3785739a",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-03 23.54.33.png",
+      "size": 265873,
+      "sha256": "9696dd03d2b3348c98f3ece3ff1ca524fbc69e8f7e5be5d3b73e53c916c8c262",
+      "storage": "git"
+    },
+    {
+      "path": "停工陈凯项目证据截图/陈凯工作对接/截屏2026-12-04 00.23.47.png",
+      "size": 307556,
+      "sha256": "e2248cd1ef01916ddbcb313eebee6d6af6e976c3d0b2658619932de72c015099",
+      "storage": "git"
+    }
+  ]
+}

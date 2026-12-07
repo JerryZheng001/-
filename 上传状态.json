@@ -1,0 +1,7 @@
+{
+  "status": "uploading",
+  "original_files": 280,
+  "original_videos": 47,
+  "expected_assets": 50,
+  "note": "视频正在上传；完成后将更新为 complete，并记录服务端 SHA-256 校验结果。"
+}
