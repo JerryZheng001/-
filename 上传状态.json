@@ -1,7 +1,308 @@
 {
-  "status": "uploading",
+  "status": "complete",
+  "release_url": "https://github.com/JerryZheng001/-/releases/tag/evidence-2026-12-07",
   "original_files": 280,
   "original_videos": 47,
-  "expected_assets": 50,
-  "note": "视频正在上传；完成后将更新为 complete，并记录服务端 SHA-256 校验结果。"
+  "verified_assets": [
+    {
+      "name": "video-6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0.mp4",
+      "size": 58215198,
+      "sha256": "6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6c976085edbcb1ac6baf562b569b0e8e8cec7ede44d3f1be15a115fc3cd0ade0.mp4"
+    },
+    {
+      "name": "video-46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7.mp4",
+      "size": 34121253,
+      "sha256": "46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-46c288d593925f2abb5f5e164b133661f17818e8f96117e7a829db7b4fd9c5f7.mp4"
+    },
+    {
+      "name": "video-b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae.mp4",
+      "size": 52667451,
+      "sha256": "b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-b1b642336153a9676b472b4e2a9844ff0b6dd68275ab21e2314349ce636261ae.mp4"
+    },
+    {
+      "name": "video-88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422.mp4",
+      "size": 9207581,
+      "sha256": "88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-88f1accea9a0a3a2dd1ef5ab401af6e6d259552b577582aef7975c5b98dee422.mp4"
+    },
+    {
+      "name": "video-54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e.mp4",
+      "size": 141965141,
+      "sha256": "54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-54285e64fbc5e624734c578b9bf88be2e383212de133760c0cb9054fc2da7c7e.mp4"
+    },
+    {
+      "name": "video-2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f.mp4",
+      "size": 183412815,
+      "sha256": "2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-2fe3b6e9db5bfeb4aa2d2ebf8f93b975377733b89ae4f2a2eb082a081b7fc09f.mp4"
+    },
+    {
+      "name": "video-e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d.mp4",
+      "size": 17394310,
+      "sha256": "e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e1ea90f535636c50c4e2a600ed01e66a37fad2fe8d7abb70dab37f6b1eb7d11d.mp4"
+    },
+    {
+      "name": "video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part001",
+      "size": 536870912,
+      "sha256": "85b9ed514cca91a4b89f6ccd8aa708743ac1cd0147083b899a1cf34af8e57da0",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part001"
+    },
+    {
+      "name": "video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part002",
+      "size": 281659060,
+      "sha256": "ffccabb836d91c062ef9ddf4706e62a4a6bcc83760395cd2e49f828f015105e8",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56aa0f15d7fe593f9a1aa2fe0fb9a998b8f33f0c4db17f7b6983e99ae6430d46.part002"
+    },
+    {
+      "name": "video-8270ad604efaf9c3d416a6bef683e9e6e0aea275dfb6d8b6384e8a1cedbfe8eb.mp4",
+      "size": 493147243,
+      "sha256": "8270ad604efaf9c3d416a6bef683e9e6e0aea275dfb6d8b6384e8a1cedbfe8eb",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-8270ad604efaf9c3d416a6bef683e9e6e0aea275dfb6d8b6384e8a1cedbfe8eb.mp4"
+    },
+    {
+      "name": "video-b5757470a9197e42bff8c72b3e4167b182a96261f2612bee1364175c087ac14d.mp4",
+      "size": 10982691,
+      "sha256": "b5757470a9197e42bff8c72b3e4167b182a96261f2612bee1364175c087ac14d",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-b5757470a9197e42bff8c72b3e4167b182a96261f2612bee1364175c087ac14d.mp4"
+    },
+    {
+      "name": "video-4dd88b615663ca4b75f7f9498a9f1a230811100575313a3df709988ef1ce9b7d.mp4",
+      "size": 41702797,
+      "sha256": "4dd88b615663ca4b75f7f9498a9f1a230811100575313a3df709988ef1ce9b7d",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-4dd88b615663ca4b75f7f9498a9f1a230811100575313a3df709988ef1ce9b7d.mp4"
+    },
+    {
+      "name": "video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part001",
+      "size": 536870912,
+      "sha256": "ef7e078d0611558d387cd90002b94e51a2a7dbb076069d891429e19fa827e591",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part001"
+    },
+    {
+      "name": "video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part002",
+      "size": 536870912,
+      "sha256": "4db17f30f63003e723638b5b905352cb5fde02d686d09b456b794a34f6b6bbae",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part002"
+    },
+    {
+      "name": "video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part003",
+      "size": 74545776,
+      "sha256": "bc9dc8d5ad6c908fca813d3216227a73caf6de12efdbb18876792e11b5ac1f70",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a51886891a534478797bfc580faf583cb3bc1133ef2fecdb22ca5434faec2917.part003"
+    },
+    {
+      "name": "video-54bf6db429fb0f50894efd0006b3b66a6440385ebca45647bd802c2d2439d3c0.mp4",
+      "size": 47377306,
+      "sha256": "54bf6db429fb0f50894efd0006b3b66a6440385ebca45647bd802c2d2439d3c0",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-54bf6db429fb0f50894efd0006b3b66a6440385ebca45647bd802c2d2439d3c0.mp4"
+    },
+    {
+      "name": "video-ce591c9839f509716053bad8fd0cc6e13596d137d3eb43409a9e4b065811c9d1.mov",
+      "size": 37504408,
+      "sha256": "ce591c9839f509716053bad8fd0cc6e13596d137d3eb43409a9e4b065811c9d1",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-ce591c9839f509716053bad8fd0cc6e13596d137d3eb43409a9e4b065811c9d1.mov"
+    },
+    {
+      "name": "video-8b223e381b0600ccfc6f0b0bd831e6e01f5861448621cabb8cea3ecafab1caab.mov",
+      "size": 39237806,
+      "sha256": "8b223e381b0600ccfc6f0b0bd831e6e01f5861448621cabb8cea3ecafab1caab",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-8b223e381b0600ccfc6f0b0bd831e6e01f5861448621cabb8cea3ecafab1caab.mov"
+    },
+    {
+      "name": "video-15673a3c7d02bd57b00d6894476ee2e4bb8b5564ead3bf97c82bf88821ccc68d.mp4",
+      "size": 343420895,
+      "sha256": "15673a3c7d02bd57b00d6894476ee2e4bb8b5564ead3bf97c82bf88821ccc68d",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-15673a3c7d02bd57b00d6894476ee2e4bb8b5564ead3bf97c82bf88821ccc68d.mp4"
+    },
+    {
+      "name": "video-c6a83d5d7803583f448f535600913b22df5c0f020b28df9dc2a1587ab534a459.mp4",
+      "size": 10923000,
+      "sha256": "c6a83d5d7803583f448f535600913b22df5c0f020b28df9dc2a1587ab534a459",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-c6a83d5d7803583f448f535600913b22df5c0f020b28df9dc2a1587ab534a459.mp4"
+    },
+    {
+      "name": "video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part001",
+      "size": 536870912,
+      "sha256": "c1aeaef57ea824e7ff40a556f024404cf2968b5254541fd67ffb22f641cd65dc",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part001"
+    },
+    {
+      "name": "video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part002",
+      "size": 40630729,
+      "sha256": "20c5aaa4ac3bc410478eb0cf487dc45cfbdea22acb6de298dc72a1d280520f77",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-0a7ed170e456b8ed0d2c814844cec8fe6d3849d9ba0c472e6cc9a3f558e722de.part002"
+    },
+    {
+      "name": "video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part001",
+      "size": 536870912,
+      "sha256": "0463b79f70a31f195882ec56339071d7d0ddf65994ef7ff88ebaa2f70f6cf455",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part001"
+    },
+    {
+      "name": "video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part002",
+      "size": 125715335,
+      "sha256": "77c68ed238cc4387d6105e79789c8cb2638016f368e42293e3cdb307414a5b1b",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-225794ea520077f401e6d0d67bf6babb443e85d38d01e7202762d1931fd5a785.part002"
+    },
+    {
+      "name": "video-6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10.mp4",
+      "size": 33522828,
+      "sha256": "6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6e0ddb4f84be4b29713cd89d716bcdeeac279f6d69f190a913ac5670b0126c10.mp4"
+    },
+    {
+      "name": "video-a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3.mp4",
+      "size": 59870521,
+      "sha256": "a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-a4db713dcd79dd31233170515fb5d5cddfbcaf6d7b1c46787279e3aa820c8bb3.mp4"
+    },
+    {
+      "name": "video-da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38.mp4",
+      "size": 139317471,
+      "sha256": "da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-da93b3905092ee249faeedc0cef1ae159cd8ce5daca0b60dc338e34ca8405c38.mp4"
+    },
+    {
+      "name": "video-e3000d26c23bfb669efe7144c86a7804e5ba1ca243435a630f4c28413d1d1257.mov",
+      "size": 348926914,
+      "sha256": "e3000d26c23bfb669efe7144c86a7804e5ba1ca243435a630f4c28413d1d1257",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e3000d26c23bfb669efe7144c86a7804e5ba1ca243435a630f4c28413d1d1257.mov"
+    },
+    {
+      "name": "video-bd76eac15a20ae5753ad0f270d691fa7c5b57581603d461594827ab6ad87a5ba.mov",
+      "size": 391511764,
+      "sha256": "bd76eac15a20ae5753ad0f270d691fa7c5b57581603d461594827ab6ad87a5ba",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-bd76eac15a20ae5753ad0f270d691fa7c5b57581603d461594827ab6ad87a5ba.mov"
+    },
+    {
+      "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part001",
+      "size": 536870912,
+      "sha256": "cf1f06bf3868bce1e68141e690ed963bc39ef64d737e27635d68b2de4b35b7c9",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part001"
+    },
+    {
+      "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part002",
+      "size": 536870912,
+      "sha256": "be69f38e48d5d0f7e46959125bd55bcd542cd4166dd022a23ee15611f95d3020",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part002"
+    },
+    {
+      "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part003",
+      "size": 536870912,
+      "sha256": "4eec8d23af7e1b76d271847d1d1619c6bb9fc9ac70561a01a27b71f2eb0c2b14",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part003"
+    },
+    {
+      "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part004",
+      "size": 536870912,
+      "sha256": "640d9d82dbf80c9d0505a1c6cbee36ac273c27eadd0fc9c133d0730e4e0d2296",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part004"
+    },
+    {
+      "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part005",
+      "size": 536870912,
+      "sha256": "d8894a5b7f989c72347640f7fb5fa6ab7324b6b323db696995ec0ff76dac45c9",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part005"
+    },
+    {
+      "name": "video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part006",
+      "size": 328258277,
+      "sha256": "dae8c4776bf5b6c0c422d01ba26b3df8ebbdfc3c865b74bfe04aca65f4650dfa",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-56893ffd8093332322bb7adaa9177f2f3addc8d625c70c472f501f78469e2fb4.part006"
+    },
+    {
+      "name": "video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part001",
+      "size": 536870912,
+      "sha256": "498f12d6cab085ef64a64a0ebe4a00236186a1a0a34ae3ada8394a3684d97b94",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part001"
+    },
+    {
+      "name": "video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part002",
+      "size": 536870912,
+      "sha256": "de5883efbfeb72f0e79b631e803c9c60c997161397f2f3459e6e21283dc9f57a",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part002"
+    },
+    {
+      "name": "video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part003",
+      "size": 342277404,
+      "sha256": "e698e3ca09a458ad4c26c903a2d626477807bf1ff256985f80bcbce240ef1ec7",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-d10b46badfc728392f11b926b0b0ac6f0a4fceef628ff798c1317c3dcf48eac8.part003"
+    },
+    {
+      "name": "video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part001",
+      "size": 536870912,
+      "sha256": "34b73d6a8afb49c2b01df78951983207934f6dc4f4a1929b671a6932f3d47f7c",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part001"
+    },
+    {
+      "name": "video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part002",
+      "size": 172531400,
+      "sha256": "b35879131f521bd4215317fc3fabb32f33afd326a5412ae6dddfd0d0559e916c",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-4c564d9700bd69d14594b30521508f42c26cb7c6b0de0abcccebbe576e086c70.part002"
+    },
+    {
+      "name": "video-9ad93643533e81b1dc9932320cbe28532eb0bb5e29a522234cc7d98b2f3ba3fe.mp4",
+      "size": 33249740,
+      "sha256": "9ad93643533e81b1dc9932320cbe28532eb0bb5e29a522234cc7d98b2f3ba3fe",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-9ad93643533e81b1dc9932320cbe28532eb0bb5e29a522234cc7d98b2f3ba3fe.mp4"
+    },
+    {
+      "name": "video-e1566f131b623ae9926af8a9510d5517cd75e2dccb6302f5e6cf31fd39ec3dce.mp4",
+      "size": 3917129,
+      "sha256": "e1566f131b623ae9926af8a9510d5517cd75e2dccb6302f5e6cf31fd39ec3dce",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e1566f131b623ae9926af8a9510d5517cd75e2dccb6302f5e6cf31fd39ec3dce.mp4"
+    },
+    {
+      "name": "video-dd7560ae625885e53b6d7cf1d768285513a1d49d874db993aa85265249751390.mp4",
+      "size": 3384646,
+      "sha256": "dd7560ae625885e53b6d7cf1d768285513a1d49d874db993aa85265249751390",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-dd7560ae625885e53b6d7cf1d768285513a1d49d874db993aa85265249751390.mp4"
+    },
+    {
+      "name": "video-635c9cab630da7997be37798ca20d535051373603c9878f2c772ab671fd2792e.mp4",
+      "size": 8293852,
+      "sha256": "635c9cab630da7997be37798ca20d535051373603c9878f2c772ab671fd2792e",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-635c9cab630da7997be37798ca20d535051373603c9878f2c772ab671fd2792e.mp4"
+    },
+    {
+      "name": "video-6ef3aa51cfc0bf06be59b055c3b02d99995c24edf1f82152a90c8c587eeb6a43.mp4",
+      "size": 1136127,
+      "sha256": "6ef3aa51cfc0bf06be59b055c3b02d99995c24edf1f82152a90c8c587eeb6a43",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-6ef3aa51cfc0bf06be59b055c3b02d99995c24edf1f82152a90c8c587eeb6a43.mp4"
+    },
+    {
+      "name": "video-13ce080fb6fd2b3fc08dbd81f29dae43df223a37123a0f438277b2ecd085ee3d.mp4",
+      "size": 4784241,
+      "sha256": "13ce080fb6fd2b3fc08dbd81f29dae43df223a37123a0f438277b2ecd085ee3d",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-13ce080fb6fd2b3fc08dbd81f29dae43df223a37123a0f438277b2ecd085ee3d.mp4"
+    },
+    {
+      "name": "video-e1f0e65df218b9cf2866adc3fb343b875610aaab0eb92bd714fc564ed0a41c0c.mp4",
+      "size": 1413835,
+      "sha256": "e1f0e65df218b9cf2866adc3fb343b875610aaab0eb92bd714fc564ed0a41c0c",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-e1f0e65df218b9cf2866adc3fb343b875610aaab0eb92bd714fc564ed0a41c0c.mp4"
+    },
+    {
+      "name": "video-315429ad0b1cb1ef2d6b9ef6e2c68d0e893b026932c232599491b41e4ed935f2.mp4",
+      "size": 7190748,
+      "sha256": "315429ad0b1cb1ef2d6b9ef6e2c68d0e893b026932c232599491b41e4ed935f2",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-315429ad0b1cb1ef2d6b9ef6e2c68d0e893b026932c232599491b41e4ed935f2.mp4"
+    },
+    {
+      "name": "video-1cacce30997e655ee09272322cd2409d778d120860fde5f38c088c27750b3649.mp4",
+      "size": 8955909,
+      "sha256": "1cacce30997e655ee09272322cd2409d778d120860fde5f38c088c27750b3649",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-1cacce30997e655ee09272322cd2409d778d120860fde5f38c088c27750b3649.mp4"
+    },
+    {
+      "name": "video-9fd900ea874c957166bed04ed9f0e7dcede68ec18b6832d9f70d28708d4b416a.mp4",
+      "size": 3344557,
+      "sha256": "9fd900ea874c957166bed04ed9f0e7dcede68ec18b6832d9f70d28708d4b416a",
+      "url": "https://github.com/JerryZheng001/-/releases/download/evidence-2026-12-07/video-9fd900ea874c957166bed04ed9f0e7dcede68ec18b6832d9f70d28708d4b416a.mp4"
+    }
+  ]
 }
